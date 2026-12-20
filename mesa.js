@@ -93,8 +93,8 @@ if(stage){
  const still=motionOff
  const bed=stage.querySelector('#tabla'),track=stage.parentElement
  const title=stage.querySelector('.introText')
- const shots=[[0,0,16,18,24,34],[2,3,84,18,24,38],[7,5,10,52,19,78],[3,4,90,52,20,68],[6,2,17,84,22,124],[5,7,82,84,21,114],[1,1,32,5,13,18],[8,6,69,6,14,20]]
- const names=['Crepe Mundi','Chocolatería Circus','Pan y Canela','Sam’s Pizzería','El Barril','El Aldabán','Las vertientes del cacao','Los pasos de los postres']
+ const shots=[[0,0,16,18,24,34],[2,3,84,18,24,38],[7,5,10,52,19,78],[3,4,90,52,20,68],[6,2,17,84,22,124],[5,7,82,84,21,114],[1,1,32,5,13,18],[8,6,69,6,14,20],[4,8,28,74,17,88]]
+ const names=['Crepe Mundi','Chocolatería Circus','Pan y Canela','Sam’s Pizzería','El Barril','El Aldabán','Las vertientes del cacao','Los pasos de los postres','El Parche de Gavo']
  for(let i=0;i<7;i++){
   const slat=document.createElement('div')
   slat.style.cssText='background-position:center '+i*100/6+'%;--offset:'+(i%2?105:-105)+'%;animation-delay:'+Math.abs(i-3)*.11+'s'
@@ -116,7 +116,7 @@ if(stage){
  const panorama=country.querySelector('img')
  if(still)track.after(country)
  const clue=stage.querySelector('#clue')
- const stories=['Tres profesores y una crepería','Los bombones de la abuela','El oficio de empezar el día','Una masa que espera 48 horas','Una receta entre dos','El jardín al anochecer','Mujeres que transforman el cacao','El primer postre en un plato rojo']
+ const stories=['Tres profesores y una crepería','Los bombones de la abuela','El oficio de empezar el día','Una masa que espera 48 horas','Una receta entre dos','El jardín al anochecer','Mujeres que transforman el cacao','El primer postre en un plato rojo','La hamburguesa que debe saber a carne']
  for(const [i,a] of items.entries()){
   const id=shots[i][1]
   a.removeAttribute('title')

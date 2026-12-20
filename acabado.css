@@ -2,7 +2,7 @@
 .area-0 main,.area-2 main,.area-3 main{isolation:isolate;background:transparent}
 .stillLife{
  position:fixed;inset:var(--headSize,78px) 0 0;z-index:-1;pointer-events:none;
- background:linear-gradient(90deg,#040909 14%,#040909e8 24%,#0409099e 43%,#04090905 71%),url(assets/Crepe_Mundi0.webp) 13vw center/cover no-repeat,#040909;
+ background:linear-gradient(90deg,#040909 14%,#040909e8 24%,#0409099e 43%,#04090905 71%),url(assets/El_Parche_de_Gavo0.webp) 13vw center/cover no-repeat,#040909;
 }
 .area-0 .sequence{background:transparent}
 html:not(.quiet) .sequence{height:calc(260svh - var(--headSize,78px))}
@@ -18,12 +18,12 @@ html:not(.quiet) #estreno{margin-top:-30svh}
 @media(max-height:680px){.stillLife{top:0}}
 @media(max-width:850px){
  .area-0 .collection:before{height:15svh}
- .stillLife{background:linear-gradient(180deg,#040909b5,#0409099e 30%,#040909ed 75%),url(assets/Crepe_Mundi0.webp) center 0/cover}
+ .stillLife{background:linear-gradient(180deg,#040909b5,#0409099e 30%,#040909ed 75%),url(assets/El_Parche_de_Gavo0.webp) center 0/cover}
  #estreno{padding-block:24svh 17svh;min-height:0;text-shadow:0 2px 8px #000}
  #estreno p{max-width:45ch}
 }
 @media(max-width:600px){
- .stillLife{background:linear-gradient(180deg,#040909ba,#04090955 15%,#040909bd 31%,#040909f0 57%,#040909 72%),url(assets/Crepe_Mundi0.webp) 50% -12svh/auto 85% no-repeat,#040909}
+ .stillLife{background:linear-gradient(180deg,#040909ba,#04090955 15%,#040909bd 31%,#040909f0 57%,#040909 72%),url(assets/El_Parche_de_Gavo0.webp) 50% -12svh/auto 85% no-repeat,#040909}
 }
 /* Reseñas y crónicas mantienen la misma superficie durante la lectura. */
 :is(.area-2,.area-3) main:has(.scene),.area-2 .tasting,.area-3 .journal,.area-3 main:has(.scene) .story{background:transparent}
